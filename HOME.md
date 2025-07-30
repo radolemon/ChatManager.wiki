@@ -11,12 +11,9 @@
       </p>
 
       <hr>     
-
-      <h3 style="margin-top: 0; color: #2980b9;">Welcome to the ChatManager Wiki</h3>
-      <p style="font-size: 1em; line-height: 1.4; color: #3b3b3b;">
-        This wiki provides MOD downloads, bug reporting, and various information.<br>
+      Welcome to the ChatManager Wiki<br>
+      This wiki provides MOD downloads, bug reporting, and various information.<br>
         We continuously update it to support your smooth MOD usage.
-      </p>
     </td>
   </tr>
 </table>
