@@ -18,4 +18,6 @@
     現在、何件のログを保持した後に古いログを削除するかの設定値を確認できます。
     [You can check the current setting for how many chat logs are kept before old ones are deleted.]
 
-> - /chatmanager autoLogCleanup maxLogFile <count> . /chatmanager autoLogCleanup maxLogFile <count><br>
+> - /chatmanager autoLogCleanup maxLogFile <**count**> . /chatmanager autoLogCleanup maxLogFile <**count**><br>
+    保持するチャットログの件数（ファイル上限）を指定できます。
+    [You can specify the maximum number of chat log files to retain.]
