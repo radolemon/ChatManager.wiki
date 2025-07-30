@@ -18,5 +18,5 @@
   </tr>
 </table>
 
-・[ダウンロード/DOWNLOAD](https://github.com/radolemon/ChatManager/wiki/DOWNLOAD) ・ [情報/INFO](https://github.com/radolemon/ChatManager/wiki/INFO)
+・[ホーム/HOME](https://github.com/radolemon/ChatManager/wiki/) ・[ダウンロード/DOWNLOAD](DOWNLOAD) ・ [情報/INFO](https://github.com/radolemon/ChatManager/wiki/INFO)
 
