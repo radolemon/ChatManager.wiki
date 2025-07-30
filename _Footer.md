@@ -1,0 +1,1 @@
+・[ホーム/HOME](https://github.com/radolemon/ChatManager/wiki/) ・[ダウンロード/DOWNLOAD](DOWNLOAD) ・ [情報/INFO](https://github.com/radolemon/ChatManager/wiki/INFO)
