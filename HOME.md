@@ -17,3 +17,6 @@
     </td>
   </tr>
 </table>
+
+- [ダウンロード/DOWNLOAD](https://github.com/radolemon/ChatManager/wiki/HOME/DOWNLOAD)
+
