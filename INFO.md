@@ -17,3 +17,5 @@
 
 > - **_/chatmanager autoLogCleanup maxLogFile <**count**> . /chatmanager autoLogCleanup maxLogFile <**count**>_**<br>
     保持するチャットログの件数（ファイル上限）を指定できます。<br>[You can specify the maximum number of chat log files to retain.]
+
+・[ホーム/HOME](https://github.com/radolemon/ChatManager/wiki/) ・[ダウンロード/DOWNLOAD](DOWNLOAD) ・ [情報/INFO](https://github.com/radolemon/ChatManager/wiki/INFO)
